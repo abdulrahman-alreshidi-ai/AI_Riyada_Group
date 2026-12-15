@@ -1,0 +1,6 @@
+model,MAE,RMSE,R2
+Linear Regression,7869.88,10337.7,-0.06
+Random Forest,8240.93,10673.78,-0.13
+Extra Trees,8281.29,10676.6,-0.1306
+Hist Gradient Boosting,8663.16,11266.85,-0.2591
+Previous Week Baseline,10543.13,13538.33,-0.818
